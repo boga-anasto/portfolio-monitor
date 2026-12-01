@@ -1,21 +1,21 @@
 {
-  "fetched_at": "2026-12-01T09:02:55.241298+00:00",
+  "fetched_at": "2026-12-01T11:43:45.501937+00:00",
   "source": "Yahoo Finance (.JK)",
   "quotes": {
     "BBCA": {
       "ok": true,
-      "price": 6025.0,
+      "price": 6075.0,
       "prev_close": 5950.0,
-      "market_time": "2026-12-01T08:49:58+00:00",
+      "market_time": "2026-12-01T09:14:43+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BMRI": {
       "ok": true,
-      "price": 4110.0,
+      "price": 4130.0,
       "prev_close": 4130.0,
-      "market_time": "2026-12-01T08:49:59+00:00",
+      "market_time": "2026-12-01T09:14:40+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
@@ -24,25 +24,25 @@
       "ok": true,
       "price": 3120.0,
       "prev_close": 3070.0,
-      "market_time": "2026-12-01T08:49:59+00:00",
+      "market_time": "2026-12-01T09:14:18+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BBNI": {
       "ok": true,
-      "price": 3680.0,
+      "price": 3690.0,
       "prev_close": 3670.0,
-      "market_time": "2026-12-01T08:49:55+00:00",
+      "market_time": "2026-12-01T09:14:43+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "ANTM": {
       "ok": true,
-      "price": 2790.0,
+      "price": 2780.0,
       "prev_close": 2730.0,
-      "market_time": "2026-12-01T08:49:59+00:00",
+      "market_time": "2026-12-01T09:14:35+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Pertambangan & energi"
@@ -51,7 +51,7 @@
       "ok": true,
       "price": 408.0,
       "prev_close": 392.0,
-      "market_time": "2026-12-01T08:49:59+00:00",
+      "market_time": "2026-12-01T09:14:51+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Pertambangan & energi"
