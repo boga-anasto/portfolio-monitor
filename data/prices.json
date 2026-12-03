@@ -1,30 +1,30 @@
 {
-  "fetched_at": "2026-12-02T09:31:56.140410+00:00",
+  "fetched_at": "2026-12-03T04:30:42.445203+00:00",
   "source": "Yahoo Finance (.JK)",
   "quotes": {
     "BBCA": {
       "ok": true,
-      "price": 6175.0,
-      "prev_close": 6075.0,
-      "market_time": "2026-12-02T09:14:56+00:00",
+      "price": 6025.0,
+      "prev_close": 6175.0,
+      "market_time": "2026-12-03T04:20:36+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BMRI": {
       "ok": true,
-      "price": 4040.0,
-      "prev_close": 4130.0,
-      "market_time": "2026-12-02T09:14:45+00:00",
+      "price": 4030.0,
+      "prev_close": 4040.0,
+      "market_time": "2026-12-03T04:20:37+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BBRI": {
       "ok": true,
-      "price": 3100.0,
-      "prev_close": 3120.0,
-      "market_time": "2026-12-02T09:14:50+00:00",
+      "price": 3090.0,
+      "prev_close": 3100.0,
+      "market_time": "2026-12-03T04:20:37+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
@@ -32,26 +32,26 @@
     "BBNI": {
       "ok": true,
       "price": 3650.0,
-      "prev_close": 3690.0,
-      "market_time": "2026-12-02T09:14:04+00:00",
+      "prev_close": 3650.0,
+      "market_time": "2026-12-03T04:20:34+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "ANTM": {
       "ok": true,
-      "price": 2740.0,
-      "prev_close": 2780.0,
-      "market_time": "2026-12-02T09:14:02+00:00",
+      "price": 2770.0,
+      "prev_close": 2740.0,
+      "market_time": "2026-12-03T04:20:23+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Pertambangan & energi"
     },
     "CUAN": {
       "ok": true,
-      "price": 392.0,
-      "prev_close": 408.0,
-      "market_time": "2026-12-02T09:14:19+00:00",
+      "price": 394.0,
+      "prev_close": 392.0,
+      "market_time": "2026-12-03T04:20:04+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Pertambangan & energi"
