@@ -1,39 +1,39 @@
 {
-  "fetched_at": "2026-12-08T12:59:20.126923+00:00",
+  "fetched_at": "2026-12-09T14:33:36.582569+00:00",
   "source": "Yahoo Finance (.JK)",
   "quotes": {
     "BBCA": {
       "ok": true,
-      "price": 6050.0,
+      "price": 5875.0,
       "prev_close": 6050.0,
-      "market_time": "2026-12-08T09:14:55+00:00",
+      "market_time": "2026-12-09T09:14:57+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BMRI": {
       "ok": true,
-      "price": 3960.0,
+      "price": 3930.0,
       "prev_close": 3960.0,
-      "market_time": "2026-12-08T09:14:49+00:00",
+      "market_time": "2026-12-09T09:13:57+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BBRI": {
       "ok": true,
-      "price": 3020.0,
-      "prev_close": 3080.0,
-      "market_time": "2026-12-08T09:14:38+00:00",
+      "price": 3000.0,
+      "prev_close": 3020.0,
+      "market_time": "2026-12-09T09:14:59+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
     },
     "BBNI": {
       "ok": true,
-      "price": 3580.0,
-      "prev_close": 3600.0,
-      "market_time": "2026-12-08T09:14:56+00:00",
+      "price": 3550.0,
+      "prev_close": 3580.0,
+      "market_time": "2026-12-09T09:14:43+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Perbankan"
@@ -41,17 +41,17 @@
     "ANTM": {
       "ok": true,
       "price": 2760.0,
-      "prev_close": 2800.0,
-      "market_time": "2026-12-08T09:14:55+00:00",
+      "prev_close": 2760.0,
+      "market_time": "2026-12-09T09:14:49+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Pertambangan & energi"
     },
     "CUAN": {
       "ok": true,
-      "price": 364.0,
-      "prev_close": 362.0,
-      "market_time": "2026-12-08T09:12:46+00:00",
+      "price": 346.0,
+      "prev_close": 364.0,
+      "market_time": "2026-12-09T09:14:40+00:00",
       "delayed_by_min": null,
       "error": null,
       "sector": "Pertambangan & energi"
