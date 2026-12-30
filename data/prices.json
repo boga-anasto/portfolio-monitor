@@ -1,59 +1,59 @@
 {
-  "fetched_at": "2026-12-30T09:09:13.252021+00:00",
+  "fetched_at": "2026-12-30T17:14:34.988929+00:00",
   "source": "Yahoo Finance (.JK)",
   "quotes": {
     "BBCA": {
-      "ok": true,
+      "ok": false,
       "price": 6025.0,
       "prev_close": 5975.0,
       "market_time": "2026-12-30T08:49:57+00:00",
       "delayed_by_min": null,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sector": "Perbankan"
     },
     "BMRI": {
-      "ok": true,
+      "ok": false,
       "price": 4030.0,
       "prev_close": 4000.0,
       "market_time": "2026-12-30T08:49:59+00:00",
       "delayed_by_min": null,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sector": "Perbankan"
     },
     "BBRI": {
-      "ok": true,
+      "ok": false,
       "price": 3060.0,
       "prev_close": 3040.0,
       "market_time": "2026-12-30T08:49:59+00:00",
       "delayed_by_min": null,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sector": "Perbankan"
     },
     "BBNI": {
-      "ok": true,
+      "ok": false,
       "price": 3300.0,
       "prev_close": 3320.0,
       "market_time": "2026-12-30T08:49:58+00:00",
       "delayed_by_min": null,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sector": "Perbankan"
     },
     "ANTM": {
-      "ok": true,
+      "ok": false,
       "price": 2500.0,
       "prev_close": 2470.0,
       "market_time": "2026-12-30T08:49:57+00:00",
       "delayed_by_min": null,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sector": "Pertambangan & energi"
     },
     "CUAN": {
-      "ok": true,
+      "ok": false,
       "price": 340.0,
       "prev_close": 322.0,
       "market_time": "2026-12-30T08:49:56+00:00",
       "delayed_by_min": null,
-      "error": null,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
       "sector": "Pertambangan & energi"
     }
   }
